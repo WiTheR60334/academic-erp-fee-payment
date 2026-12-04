@@ -12,7 +12,6 @@ The project also includes the Accounts Admin fee-bill management functions that 
 |---|---|
 | React frontend | <https://academic-erp-fee-payment-web.onrender.com/> |
 | Spring Boot backend | <https://academic-erp-fee-payment-api.onrender.com> |
-| GitHub repository | <https://github.com/WiTheR60334/academic-erp-fee-payment> |
 
 The backend is hosted on Render and uses a TiDB Cloud Starter database through its MySQL-compatible protocol. The frontend is deployed as a Render Static Site.
 
