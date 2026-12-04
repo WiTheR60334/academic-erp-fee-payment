@@ -13,6 +13,9 @@ with use case 6.2) since bills must exist and be manageable for 6.1 to be
 demoable end-to-end, and the project deliverables require both an Admin and a
 Normal User role.
 
+- Frontend: https://academic-erp-fee-payment-web.onrender.com/
+- Backend: https://academic-erp-fee-payment-api.onrender.com/
+
 ## Stack
 
 - **Frontend:** React 18 + Vite, axios, react-router
@@ -101,6 +104,8 @@ npm run dev
 Frontend runs on `http://localhost:5173`.
 
 ## 5. Demo script (matches Deliverable #3: Individual Demo)
+
+## Live Deployment
 
 **a) Normal flow (Student):**
 1. Sign in with the Student Google account.
